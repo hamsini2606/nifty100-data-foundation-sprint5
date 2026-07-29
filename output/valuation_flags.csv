@@ -1,0 +1,7 @@
+company_id,year,market_cap_crore,pe_ratio,pb_ratio,ev_ebitda,fcf_yield_pct,flag
+INFY,2023,871427.0,71.12,11.97,5.78,,Caution
+RELIANCE,2021,477545.63,14.91,14.48,36.28,,Discount
+RELIANCE,2022,421125.76,34.76,7.47,10.91,,Discount
+TCS,2021,351038.19,79.57,11.14,23.13,,Caution
+TCS,2023,405916.42,8.74,13.8,29.01,,Discount
+TCS,2024,461188.15,78.69,6.08,29.94,,Caution

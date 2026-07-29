@@ -13,4 +13,4 @@ filters:
   net_profit_min: -999999
   eps_cagr_5yr_min: -999
   asset_turnover_min: 0
-  sales_min: 0
+  sales_min: 0s
