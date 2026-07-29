@@ -110,3 +110,10 @@ st.dataframe(
     table,
     use_container_width=True
 )
+benchmark = peers[
+    peers["is_benchmark"] == 1
+]
+
+st.subheader("Benchmark Company")
+
+st.dataframe(benchmark)

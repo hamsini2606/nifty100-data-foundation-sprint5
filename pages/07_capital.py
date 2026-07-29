@@ -22,3 +22,7 @@ st.dataframe(
     market,
     use_container_width=True
 )
+for _, row in df.iterrows():
+    st.markdown(
+        f"[📄 {row['Year']} Annual Report]({row['Annual_Report']})"
+    )

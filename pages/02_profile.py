@@ -129,3 +129,13 @@ if not cf.empty:
         fig,
         use_container_width=True
     )
+    pros = load("pros_cons_raw")
+
+pc = pros[pros["company_id"] == ticker]
+
+if not pc.empty:
+    st.success("Pros")
+    st.write(pc.iloc[0]["pros"])
+
+    st.error("Cons")
+    st.write(pc.iloc[0]["cons"])

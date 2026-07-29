@@ -88,3 +88,7 @@ st.dataframe(
     ratios.head(20),
     use_container_width=True
 )
+st.metric("🏢 Companies", len(companies))
+st.metric("📈 Avg P/E", round(market["pe_ratio"].mean(), 2))
+st.metric("💰 Avg P/B", round(market["pb_ratio"].mean(), 2))
+st.metric("📊 Avg ROE", round(ratios["return_on_equity_pct"].mean(), 2))

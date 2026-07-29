@@ -68,10 +68,10 @@ df["flag"] = df.apply(label, axis=1)
 cols = [
     "company_id",
     "year",
-    "market_cap_crore",
     "pe_ratio",
     "pb_ratio",
     "ev_ebitda",
+    "market_cap_crore",
     "fcf_yield_pct",
     "flag"
 ]

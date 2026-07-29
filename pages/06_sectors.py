@@ -43,3 +43,12 @@ if "market_cap_crore" in df.columns:
     st.plotly_chart(fig, use_container_width=True)
 
 st.dataframe(df)
+fig = px.bar(
+    merged.groupby("broad_sector")["pe_ratio"]
+    .mean()
+    .reset_index(),
+    x="broad_sector",
+    y="pe_ratio"
+)
+
+st.plotly_chart(fig)

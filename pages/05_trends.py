@@ -40,3 +40,6 @@ if len(selected):
     )
 
     st.plotly_chart(fig, use_container_width=True)
+    df["YoY %"] = df["sales"].pct_change() * 100
+
+st.dataframe(df[["year", "sales", "YoY %"]])

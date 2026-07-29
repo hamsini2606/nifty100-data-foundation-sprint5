@@ -72,6 +72,13 @@ st.dataframe(
 csv = filtered.to_csv(index=False)
 
 st.download_button(
+    "📥 Download CSV",
+    csv,
+    "screener_results.csv",
+    "text/csv"
+)
+
+st.download_button(
     "Download CSV",
     csv,
     "screener.csv",
