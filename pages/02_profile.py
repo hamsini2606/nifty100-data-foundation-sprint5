@@ -6,6 +6,7 @@ from src.dashboard.utils.db import (
     get_profit,
     get_cashflow,
     get_sectors,
+    load,
 )
 
 st.title("🏢 Company Profile")

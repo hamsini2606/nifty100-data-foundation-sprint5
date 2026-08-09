@@ -1,0 +1,332 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ABB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+ABB,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+ADANIENSOL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ADANIENSOL,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,79.3
+ADANIENT,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ADANIENT,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,88.66
+ADANIENT,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+ADANIENT,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,93.71
+ADANIENT,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+ADANIGREEN,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ADANIGREEN,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+ADANIGREEN,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+ADANIGREEN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+ADANIPORTS,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ADANIPORTS,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,80.39
+ADANIPORTS,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,72.84
+ADANIPOWER,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ADANIPOWER,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,75.31
+ADANIPOWER,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+ADANIPOWER,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+AMBUJACEM,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,88.0
+AMBUJACEM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+APOLLOHOSP,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+APOLLOHOSP,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70.99
+APOLLOHOSP,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+APOLLOHOSP,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,70.09
+APOLLOHOSP,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+ASIANPAINT,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ASIANPAINT,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+ASIANPAINT,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,73.9
+ATGL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ATGL,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,94.76
+ATGL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,80.5
+AXISBANK,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+AXISBANK,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69.96
+AXISBANK,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+AXISBANK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+AXISBANK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+BAJAJ-AUTO,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BAJAJ-AUTO,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.45
+BAJAJ-AUTO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+BAJAJFINSV,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BAJAJFINSV,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,75.3
+BAJAJFINSV,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,69.74
+BAJAJFINSV,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,84.67
+BAJAJFINSV,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+BAJAJHLDNG,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BAJAJHLDNG,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+BAJAJHLDNG,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+BAJAJHLDNG,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,84.64
+BAJFINANCE,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BAJFINANCE,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,82.23
+BAJFINANCE,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+BAJFINANCE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+BAJFINANCE,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,90.85
+BAJFINANCE,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+BANKBARODA,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BANKBARODA,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+BANKBARODA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+BANKBARODA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+BEL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BEL,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,67.53
+BEL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+BEL,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+BHARTIARTL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BHARTIARTL,pro,PRO_FALLBACK,The company demonstrates positive financial signals across the available financial data,61.0
+BHEL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BHEL,pro,PRO_FALLBACK,The company demonstrates positive financial signals across the available financial data,61.0
+BOSCHLTD,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BOSCHLTD,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.52
+BOSCHLTD,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+BOSCHLTD,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+BOSCHLTD,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+BOSCHLTD,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+BPCL,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,88.0
+BPCL,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70.91
+BPCL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,81.36
+BPCL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+BRITANNIA,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+BRITANNIA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,90.6
+CANBK,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+CANBK,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+CANBK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+CHOLAFIN,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+CHOLAFIN,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,82.58
+CHOLAFIN,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,77.3
+CHOLAFIN,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,91.21
+CHOLAFIN,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+CHOLAFIN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+CIPLA,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+CIPLA,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,65.4
+CIPLA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+CIPLA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,91.0
+CIPLA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+COALINDIA,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+COALINDIA,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,81.47
+COALINDIA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,81.24
+COALINDIA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80.2
+COALINDIA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+DABUR,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+DABUR,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,93.24
+DIVISLAB,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+DIVISLAB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+DLF,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+DLF,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+DLF,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+DMART,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+DMART,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,83.15
+DMART,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,75.86
+DMART,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+DMART,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,71.34
+DMART,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+DRREDDY,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+DRREDDY,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,83.51
+DRREDDY,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+DRREDDY,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,93.52
+DRREDDY,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+EICHERMOT,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+EICHERMOT,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71.64
+EICHERMOT,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,91.84
+EICHERMOT,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+EICHERMOT,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,78.0
+EICHERMOT,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+GAIL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+GAIL,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,83.2
+GAIL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,93.62
+GODREJCP,con,CON_04,Company reported a net loss in the most recent financial year,95.0
+GODREJCP,pro,PRO_FALLBACK,The company demonstrates positive financial signals across the available financial data,61.0
+GRASIM,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+GRASIM,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66.49
+HAL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HAL,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,79.35
+HAL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HAL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,91.71
+HAL,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+HAVELLS,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HAVELLS,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,72.16
+HAVELLS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HCLTECH,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HCLTECH,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HDFCBANK,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+HDFCBANK,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,87.97
+HDFCBANK,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70.37
+HDFCLIFE,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HDFCLIFE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HEROMOTOCO,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HEROMOTOCO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HEROMOTOCO,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+HINDALCO,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HINDALCO,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+HINDALCO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HINDALCO,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,90.11
+HINDALCO,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+HINDUNILVR,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+HINDUNILVR,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+HINDUNILVR,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+ICICIBANK,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+ICICIBANK,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73.58
+ICICIBANK,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,78.33
+ICICIBANK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+ICICIBANK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+ICICIGI,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ICICIGI,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70.31
+ICICIGI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+ICICIPRULI,con,CON_12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,82.0
+ICICIPRULI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+ICICIPRULI,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+INDIGO,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+INDIGO,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+INDIGO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,92.61
+INDUSINDBK,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+INDUSINDBK,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,85.18
+INDUSINDBK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66.56
+INDUSINDBK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+INFY,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+INFY,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+IOC,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,88.0
+IOC,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,75.54
+IOC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,80.28
+IRCTC,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+IRCTC,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+IRCTC,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+IRCTC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+IRCTC,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,82.19
+IRCTC,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+IRFC,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+IRFC,pro,PRO_FALLBACK,The company demonstrates positive financial signals across the available financial data,61.0
+ITC,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ITC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+ITC,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+JINDALSTEL,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,88.0
+JINDALSTEL,pro,PRO_FALLBACK,The company demonstrates positive financial signals across the available financial data,61.0
+JIOFIN,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+JIOFIN,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+JIOFIN,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+JIOFIN,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+JIOFIN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+JSWENERGY,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+JSWENERGY,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,74.34
+JSWENERGY,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+JSWSTEEL,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+JSWSTEEL,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,76.69
+JSWSTEEL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,76.26
+KOTAKBANK,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+KOTAKBANK,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71.39
+KOTAKBANK,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70.09
+KOTAKBANK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74.15
+KOTAKBANK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+LICI,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+LICI,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+LICI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+LICI,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+LICI,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+LODHA,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+LODHA,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,86.26
+LODHA,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+LODHA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65.94
+LODHA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+LT,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+LT,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.25
+LTIM,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+LTIM,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+LTIM,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,72.89
+LTIM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+LTIM,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66.06
+M&M,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+M&M,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71.77
+M&M,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+M&M,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+M&M,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+MARUTI,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+MARUTI,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,74.71
+MARUTI,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,92.38
+MARUTI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+MARUTI,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80.81
+MARUTI,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+MOTHERSON,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+MOTHERSON,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70.01
+MOTHERSON,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,79.64
+MOTHERSON,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,72.84
+MOTHERSON,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+NAUKRI,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+NAUKRI,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,82.89
+NAUKRI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+NESTLEIND,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+NESTLEIND,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+NESTLEIND,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,68.68
+NESTLEIND,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+NHPC,con,CON_12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,82.0
+NHPC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,81.24
+NTPC,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+NTPC,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65.03
+ONGC,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+ONGC,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,77.68
+ONGC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,81.36
+ONGC,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+PFC,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+PFC,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,92.02
+PFC,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+PIDILITIND,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+PIDILITIND,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.65
+PIDILITIND,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+PNB,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+PNB,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+PNB,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+PNB,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+POWERGRID,con,CON_12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,82.0
+POWERGRID,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+RECLTD,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+RECLTD,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,94.68
+RECLTD,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+RELIANCE,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+RELIANCE,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73.3
+RELIANCE,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65.32
+SBILIFE,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+SBILIFE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+SBILIFE,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+SBIN,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+SBIN,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,90.75
+SBIN,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+SBIN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+SHREECEM,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+SHREECEM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,89.83
+SHRIRAMFIN,con,CON_06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,92.0
+SHRIRAMFIN,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,80.98
+SHRIRAMFIN,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+SHRIRAMFIN,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,71.34
+SHRIRAMFIN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+SIEMENS,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+SIEMENS,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,79.57
+SIEMENS,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+SIEMENS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+SIEMENS,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+SIEMENS,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+SUNPHARMA,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+SUNPHARMA,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+SUNPHARMA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+SUNPHARMA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,86.49
+SUNPHARMA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+TATACONSUM,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TATACONSUM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+TATACONSUM,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,83.93
+TATAMOTORS,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TATAMOTORS,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.42
+TATAPOWER,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TATAPOWER,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71.08
+TATAPOWER,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,89.52
+TATAPOWER,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+TATAPOWER,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+TATASTEEL,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,88.0
+TATASTEEL,pro,PRO_FALLBACK,The company demonstrates positive financial signals across the available financial data,61.0
+TCS,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TCS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0
+TECHM,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TECHM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,83.86
+TITAN,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TITAN,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,86.89
+TITAN,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+TITAN,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,81.14
+TITAN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+TORNTPHARM,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TORNTPHARM,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
+TRENT,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TRENT,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0
+TRENT,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0
+TVSMOTOR,con,CON_FALLBACK,Some financial indicators require continued monitoring based on the available historical data,61.0
+TVSMOTOR,pro,PRO_04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,78.8
+TVSMOTOR,pro,PRO_06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0
+TVSMOTOR,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,93.0
+TVSMOTOR,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.0
